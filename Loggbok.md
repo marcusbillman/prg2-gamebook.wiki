@@ -13,3 +13,9 @@
 - Planerade programmets arkitektur och gjorde klart klassdiagrammet.
 
 **Nästa gång:** Påbörja kodandet med att skapa filstrukturen och klasserna.
+
+### 1 februari 2021
+
+- Skapade klasserna `Link`, `Page` och `Model`
+
+**Nästa gång:** Skriv avsaknad Javadoc och påbörja editorns UI
