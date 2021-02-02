@@ -19,3 +19,10 @@
 - Skapade klasserna `Link`, `Page` och `Model`
 
 **Nästa gång:** Skriv avsaknad Javadoc och påbörja editorns UI
+
+### 2 februari 2021
+
+- Skrev Javadoc för `Link` och `Model`
+- Skapade och designade editorns UI
+
+**Nästa gång:** Implementera metoder i `EditorView`
