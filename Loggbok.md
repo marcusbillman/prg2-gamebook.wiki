@@ -26,4 +26,4 @@
 - Skapade klassen `EditorView`
 - Skapade och designade editorns UI
 
-**Nästa gång:** Implementera metoder i `EditorView`
+**Nästa gång:** Implementera metoder i `EditorView` för att läsa från och skriva till UI:n
