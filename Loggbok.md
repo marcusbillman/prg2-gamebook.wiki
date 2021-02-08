@@ -43,4 +43,4 @@
 - [Utanför lektion] Lade till några saknade knappar och finslipade UI:n för att göra den mindre whacky
 - [Utanför lektion] Uppdatera UI:n när användaren klickar på en sida i "sidebaren"
 
-**Nästa gång (på riktigt):** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`. Implementera uppdaterande av data i databasen.
+**Nästa gång (på riktigt):** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`. Implementera redigering av data i soloäventyret.
