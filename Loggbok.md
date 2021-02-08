@@ -31,8 +31,9 @@
 ### 8 februari 2021
 
 - Insåg att jag tänkt fel med min modell. Modellen ska ju **inte** spara en kopia av hela databasens innehåll.
-- Skapade klassen `DatabaseModel` som ska ersätta den nuvarande `Model`.
+- Skapade klassen `DatabaseModel` som ska ersätta den nuvarande `Model` (och fungera på ett vettigt sätt).
 - Implementerade några användbara metoder i `EditorView`. Klassen saknar dock fortfarande majoriteten av sin funktionalitet.
 - Lade till MySQL connector-biblioteket, skapade `DatabaseLoginData` och motsvarande `DatabaseLoginDataExample`, samt implementerade anslutningen till databasen.
+- Skapade `Controller` och `Main` eftersom de behövs för att testköra programmet hädanefter.
 
 **Nästa gång:** Radera klassen `Model` samt hämta innehåll från databasen och visa i editorns UI.
