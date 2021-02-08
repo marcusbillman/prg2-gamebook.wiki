@@ -37,3 +37,10 @@
 - Skapade `Controller` och `Main` eftersom de behövs för att testköra programmet hädanefter.
 
 **Nästa gång:** Radera klassen `Model` samt hämta innehåll från databasen och visa i editorns UI.
+
+- [Utanför lektion] Implementerade metoder i `DatabaseModel` för att hämta sidor från databasen
+- [Utanför lektion] Implementerade cache för sidor och länkar i `DatabaseModel` som sparas varje gång data hämtas från databasen
+- [Utanför lektion] Lade till några saknade knappar och finslipade UI:n för att göra den mindre whacky
+- [Utanför lektion] Uppdatera UI:n när användaren klickar på en sida i "sidebaren"
+
+**Nästa gång (på riktigt):** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`. Implementera uppdaterande av data i databasen.
