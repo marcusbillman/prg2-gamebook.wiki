@@ -16,14 +16,23 @@
 
 ### 1 februari 2021
 
-- Skapade klasserna `Link`, `Page` och `Model`
+- Skapade klasserna `Link`, `Page` och `Model`.
 
-**Nästa gång:** Skriv avsaknad Javadoc och påbörja editorns UI
+**Nästa gång:** Skriv avsaknad Javadoc och påbörja editorns UI.
 
 ### 2 februari 2021
 
-- Skrev Javadoc för `Link` och `Model`
-- Skapade klassen `EditorView`
-- Skapade och designade editorns UI
+- Skrev Javadoc för `Link` och `Model`.
+- Skapade klassen `EditorView`.
+- Skapade och designade editorns UI.
 
-**Nästa gång:** Implementera metoder i `EditorView` för att läsa från och skriva till UI:n
+**Nästa gång:** Implementera metoder i `EditorView` för att läsa från och skriva till UI:n.
+
+### 8 februari 2021
+
+- Insåg att jag tänkt fel med min modell. Modellen ska ju **inte** spara en kopia av hela databasens innehåll.
+- Skapade klassen `DatabaseModel` som ska ersätta den nuvarande `Model`.
+- Implementerade några användbara metoder i `EditorView`. Klassen saknar dock fortfarande majoriteten av sin funktionalitet.
+- Lade till MySQL connector-biblioteket, skapade `DatabaseLoginData` och motsvarande `DatabaseLoginDataExample`, samt implementerade anslutningen till databasen.
+
+**Nästa gång:** Radera klassen `Model` samt hämta innehåll från databasen och visa i editorns UI.
