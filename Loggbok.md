@@ -52,4 +52,4 @@
 - [Utanför lektion] Implementerade redigering av sidors brödtext samt länkars text och destinations-sida.
 - [Utanför lektion] Skrev avsaknad Javadoc
 
-**Nästa gång:** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`.
+**Nästa gång:** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`. Börja implementera skapande av sidor och länkar.
