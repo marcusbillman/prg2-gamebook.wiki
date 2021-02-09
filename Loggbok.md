@@ -49,7 +49,7 @@
 
 - [Utanför lektion] Ändrade hur programmet hämtar sidor så att länkarna inte hämtas när listan av sidor hämtas.
 - [Utanför lektion] Implementerade metoden `getPage` för att hämta en enskild sida inklusive dess länkar från databasen. Länkar hämtas nu från databasen varje gång användaren klickar på en sida i "sidebaren"
-- [Utanför lektion] Implementerade redigering av länkars text och destinations-sida.
+- [Utanför lektion] Implementerade redigering av sidors brödtext samt länkars text och destinations-sida.
 - [Utanför lektion] Skrev avsaknad Javadoc
 
 **Nästa gång:** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`.
