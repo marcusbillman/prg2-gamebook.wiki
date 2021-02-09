@@ -44,3 +44,9 @@
 - [Utanför lektion] Uppdatera UI:n när användaren klickar på en sida i "sidebaren"
 
 **Nästa gång (på riktigt):** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`. Börja implementera redigering av data i soloäventyret.
+
+### 9 februari 2021
+
+- [Utanför lektion] Ändrade hur programmet hämtar sidor så att länkarna inte hämtas när listan av sidor hämtas.
+- [Utanför lektion] Implementerade metoden `getPage` för att hämta en enskild sida inklusive dess länkar från databasen. Länkar hämtas nu från databasen varje gång användaren klickar på en sida i "sidebaren"
+- [Utanför lektion] Implementerade redigering av länkars text.
