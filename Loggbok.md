@@ -53,3 +53,9 @@
 - [Utanför lektion] Skrev avsaknad Javadoc
 
 **Nästa gång:** Fråga Magnus om jag tänker rätt kring min databas-modell med cache. Radera klassen `Model`. Börja implementera skapande av sidor och länkar.
+
+### 10 februari 2021
+
+- [Utanför lektion] Gjorde det möjligt att stänga programmet (det kan vara en bra feature)
+
+**Nästa gång:**
