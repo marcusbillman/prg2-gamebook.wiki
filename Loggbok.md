@@ -56,6 +56,8 @@
 
 ### 10 februari 2021
 
-- [Utanför lektion] Gjorde det möjligt att stänga programmet (det kan vara en bra feature)
+- [Utanför lektion] Gjorde det möjligt att stänga programmet (det kan vara en bra feature).
+- [Utanför lektion] Implementerade skapande av sidor och länkar.
+- [Utanför lektion] Raderade klassen `Model` (till slut)
 
-**Nästa gång:**
+**Nästa gång:** Implementera radering av sidor och länkar.
