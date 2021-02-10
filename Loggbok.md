@@ -58,6 +58,6 @@
 
 - [Utanför lektion] Gjorde det möjligt att stänga programmet (det kan vara en bra feature).
 - [Utanför lektion] Implementerade skapande av sidor och länkar.
-- [Utanför lektion] Raderade klassen `Model` (till slut)
+- [Utanför lektion] Snackade lite med Magnus och raderade klassen `Model` (till slut)
 
 **Nästa gång:** Implementera radering av sidor och länkar.
