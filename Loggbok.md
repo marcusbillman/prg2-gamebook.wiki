@@ -61,3 +61,13 @@
 - [Utanför lektion] Snackade lite med Magnus och raderade klassen `Model` (till slut)
 
 **Nästa gång:** Implementera radering av sidor och länkar.
+
+### 11 februari 2021
+
+- [Utanför lektion] Fixade en exception när man klickar i en tom del av en tabell.
+- [Utanför lektion] Implementerade radering av sidor och länkar.
+- [Utanför lektion] Refaktoriserade koden för att ladda om listan med sidor, samt koden för att välja en sida.
+- [Utanför lektion] Bytte `MouseEvent` mot `ListSelectionEvent` för att upptäcka interaktion med "sidebaren" på ett snyggare sätt.
+- [Utanför lektion] Implementerade en kryssruta för att välja huruvida sidan är ett slut på soloäventyret.
+
+**Nästa gång:** Ta bort "Save"-knappen och uppdatera istället sidans text när användaren slutar skriva. Inaktivera UI-element när de inte får användas.
