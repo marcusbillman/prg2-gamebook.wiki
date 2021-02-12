@@ -71,3 +71,11 @@
 - [Utanför lektion] Implementerade en kryssruta för att välja huruvida sidan är ett slut på soloäventyret.
 
 **Nästa gång:** Ta bort "Save"-knappen och uppdatera istället sidans text när användaren slutar skriva. Inaktivera UI-element när de inte får användas.
+
+### 12 februari 2021
+- [Utanför lektion] UI-element aktiveras och inaktiveras nu efter behov. Till exempel är knappen för att radera länkar endast aktiverad när en länk är markerad.
+- [Utanför lektion] Rätt länk markeras nu automatiskt när en länk skapas eller raderas.
+- [Utanför lektion] Gjorde det omöjligt att flytta tabellkolumner genom att klicka och dra med musen.
+- [Utanför lektion] Insåg att det blir jobbigt att implementera automatisk sparning när användaren slutar skriva.
+
+**Nästa gång:** Skapa Gamebook Player
