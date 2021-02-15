@@ -78,4 +78,12 @@
 - [Utanför lektion] Gjorde det omöjligt att flytta tabellkolumner genom att klicka och dra med musen.
 - [Utanför lektion] Insåg att det blir jobbigt att implementera automatisk sparning när användaren slutar skriva.
 
-**Nästa gång:** Skapa Gamebook Player
+**Nästa gång:** Börja skapa Gamebook Player
+
+### 15 februari 2021
+
+- "Save"-knappen för en sidas brödtext aktiveras och inaktiveras nu efter behov.
+- Implementerade validering på länkars mål-sid-id så att en länk inte får peka till en icke-existerande sida.
+- Skapade klasserna `PlayerController`, `PlayerView` och `PlayerMain` med lite boilerplate-kod.
+
+**Nästa gång:** Designa UI för Gamebook Player
