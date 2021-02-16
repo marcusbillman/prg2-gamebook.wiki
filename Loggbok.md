@@ -92,5 +92,6 @@
 
 - Skapade grundläggande UI för Gamebook Player.
 - Implementerade generering av länk-knappar med tillhörande `ActionListener` i Gamebook Player.
+- Visade sidans brödtext i Gamebook Player
 
-**Nästa gång:** Visa sidans brödtext och gör länkarna funktionella.
+**Nästa gång:** Gör länkarna funktionella och fixa den skumma fönsterstorleken.
