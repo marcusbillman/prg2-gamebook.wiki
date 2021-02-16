@@ -87,3 +87,10 @@
 - Skapade klasserna `PlayerController`, `PlayerView` och `PlayerMain` med lite boilerplate-kod.
 
 **Nästa gång:** Designa UI för Gamebook Player
+
+### 16 februari 2021
+
+- Skapade grundläggande UI för Gamebook Player.
+- Implementerade generering av länk-knappar med tillhörande `ActionListener` i Gamebook Player.
+
+**Nästa gång:** Visa sidans brödtext och gör länkarna funktionella.
