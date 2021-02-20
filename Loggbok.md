@@ -95,3 +95,11 @@
 - Visade sidans brödtext i Gamebook Player
 
 **Nästa gång:** Gör länkarna funktionella och fixa den skumma fönsterstorleken.
+
+### 20 februari 2021
+
+- [Utanför lektion] Gjorde länkarna funktionella, så att spelaren tas till rätt sida.
+- [Utanför lektion] Fixade den skumma fönsterstorleken (genom att ändra värden på måfå, så det kan behövas fixas igen).
+- [Utanför lektion] Lade till en "Refresh"-knapp i Gamebook Editor.
+
+**Nästa gång:** Fixa UI-explosionen som sker när editorns fönster ändrar storlek.
