@@ -101,5 +101,9 @@
 - [Utanför lektion] Gjorde länkarna funktionella, så att spelaren tas till rätt sida.
 - [Utanför lektion] Fixade den skumma fönsterstorleken (genom att ändra värden på måfå, så det kan behövas fixas igen).
 - [Utanför lektion] Lade till en "Refresh"-knapp i Gamebook Editor.
+- [Utanför lektion] Implementerade säker stängning som stänger databasanslutningen i Gamebook Player.
+- [Utanför lektion] Om en länk inte har någon text så visas nu "Next" i Gamebook Player.
+- [Utanför lektion] Lade till knappar för att börja om eller avsluta när spelaren når en slutsida.
+- [Utanför lektion] Fixade några varningar samt städade kod och Javadoc-kommentarer.
 
-**Nästa gång:** Fixa UI-explosionen som sker när editorns fönster ändrar storlek.
+**Nästa gång:** Fixa UI-explosionen som sker när editorns fönster ändrar storlek. Finslipa på detaljer som uppkommer.
