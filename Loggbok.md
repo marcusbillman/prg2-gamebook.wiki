@@ -76,7 +76,7 @@
 - [Utanför lektion] UI-element aktiveras och inaktiveras nu efter behov. Till exempel är knappen för att radera länkar endast aktiverad när en länk är markerad.
 - [Utanför lektion] Rätt länk markeras nu automatiskt när en länk skapas eller raderas.
 - [Utanför lektion] Gjorde det omöjligt att flytta tabellkolumner genom att klicka och dra med musen.
-- [Utanför lektion] Insåg att det blir jobbigt att implementera automatisk sparning när användaren slutar skriva.
+- [Utanför lektion] Insåg att det blir jobbigt att implementera automatisk sparning när användaren slutar skriva, så jag skippar det.
 
 **Nästa gång:** Börja skapa Gamebook Player
 
@@ -113,8 +113,11 @@
 - Stängde av redigering för textrutan i Gamebook Player.
 - Gjorde editorns två paneler skalbara med hjälp av en `JSplitPane`. Som en händelse fixade detta även UI-explosionen.
 - [Utanför lektion] Lade till en databasdump i repositoryt.
-- [Utanför lektion] Fixade en exception i editorn när den sista sidan raderas.
-- [Utanför lektion] Editorns högra panel rensas nu när "Refresh"-knappen klickas på.
-- [Utanför lektion] Stängde av möjligheten att markera flera tabellrader.
+- [Utanför lektion] Fixade några problem i Gamebook Editor:
+    - Fixade en exception i editorn när den sista sidan raderas.
+    - Editorns högra panel rensas nu när "Refresh"-knappen klickas på.
+    - Fixade missade klickningar på länktabellen genom att använda `mousePressed()` istället för `mouseClicked()` i dess `MouseListener`.
+    - Den högra panelen uppdateras nu när en länk redigeras.
+    - Stängde av möjligheten att markera flera tabellrader.
 
 **Nästa gång:** Finslipa eventuellt på detaljer som uppkommer.
