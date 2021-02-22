@@ -115,5 +115,6 @@
 - [Utanför lektion] Lade till en databasdump i repositoryt.
 - [Utanför lektion] Fixade en exception i editorn när den sista sidan raderas.
 - [Utanför lektion] Editorns högra panel rensas nu när "Refresh"-knappen klickas på.
+- [Utanför lektion] Stängde av möjligheten att markera flera tabellrader.
 
 **Nästa gång:** Finslipa eventuellt på detaljer som uppkommer.
