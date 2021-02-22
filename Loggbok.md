@@ -112,6 +112,8 @@
 
 - Stängde av redigering för textrutan i Gamebook Player.
 - Gjorde editorns två paneler skalbara med hjälp av en `JSplitPane`. Som en händelse fixade detta även UI-explosionen.
-- HEMMA: COMMITTA DATABASDUMP
+- [Utanför lektion] Lade till en databasdump i repositoryt.
+- [Utanför lektion] Fixade en exception i editorn när den sista sidan raderas.
+- [Utanför lektion] Editorns högra panel rensas nu när "Refresh"-knappen klickas på.
 
-**Nästa gång:** Finslipa på detaljer som uppkommer.
+**Nästa gång:** Finslipa eventuellt på detaljer som uppkommer.
