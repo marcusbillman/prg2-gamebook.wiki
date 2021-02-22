@@ -107,3 +107,11 @@
 - [Utanför lektion] Fixade några varningar samt städade kod och Javadoc-kommentarer.
 
 **Nästa gång:** Fixa UI-explosionen som sker när editorns fönster ändrar storlek. Finslipa på detaljer som uppkommer.
+
+### 22 februari 2021
+
+- Stängde av redigering för textrutan i Gamebook Player.
+- Gjorde editorns två paneler skalbara med hjälp av en `JSplitPane`. Som en händelse fixade detta även UI-explosionen.
+- HEMMA: COMMITTA DATABASDUMP
+
+**Nästa gång:** Finslipa på detaljer som uppkommer.
