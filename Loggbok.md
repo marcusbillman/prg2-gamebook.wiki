@@ -115,7 +115,7 @@
 - [Utanför lektion] Lade till en databasdump i repositoryt.
 - [Utanför lektion] Fixade några problem i Gamebook Editor:
     - Fixade en exception när den sista sidan raderas.
-    - Editorns högra panel rensas nu när "Refresh"-knappen klickas på.
+    - Den högra panelen rensas nu när "Refresh"-knappen klickas på.
     - Fixade missade klickningar på länktabellen genom att använda `mousePressed()` istället för `mouseClicked()` i dess `MouseListener`.
     - Den högra panelen uppdateras nu när en länk redigeras.
     - Stängde av möjligheten att markera flera tabellrader.
