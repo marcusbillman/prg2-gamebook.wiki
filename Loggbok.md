@@ -114,7 +114,7 @@
 - Gjorde editorns två paneler skalbara med hjälp av en `JSplitPane`. Som en händelse fixade detta även UI-explosionen.
 - [Utanför lektion] Lade till en databasdump i repositoryt.
 - [Utanför lektion] Fixade några problem i Gamebook Editor:
-    - Fixade en exception i editorn när den sista sidan raderas.
+    - Fixade en exception när den sista sidan raderas.
     - Editorns högra panel rensas nu när "Refresh"-knappen klickas på.
     - Fixade missade klickningar på länktabellen genom att använda `mousePressed()` istället för `mouseClicked()` i dess `MouseListener`.
     - Den högra panelen uppdateras nu när en länk redigeras.
