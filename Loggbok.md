@@ -121,3 +121,7 @@
     - Stängde av möjligheten att markera flera tabellrader.
 
 **Nästa gång:** Finslipa eventuellt på detaljer som uppkommer.
+
+### 23 februari
+
+- Körde automatisk kodinspektion och -städning i IntelliJ.
