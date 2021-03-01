@@ -4,7 +4,7 @@
 
 - Skapade repository med readme och några wiki-sidor.
 - Skrev projektbeskrivning i readme.
-- Tänkte lite på klasstruktur och påbörjade ett klassdiagram.
+- Tänkte lite på klasstruktur och påbörjade ett [klassdiagram](https://raw.githubusercontent.com/marcusbillman/prg2-gamebook/main/class-diagram.png).
 
 **Nästa gång:** Gör klart klassdiagrammet och om det finns tid, börja skapa de grundläggande klasserna.
 
@@ -131,3 +131,4 @@
 - Lade till några avsaknade `@param` och genererade Javadoc.
 - Skapade Wiki-sida för [post mortem](https://github.com/marcusbillman/prg2-gamebook/wiki/Post-mortem).
 - Uppdaterade `README.md` med screenshots och länk till post mortem.
+- [Utanför lektion] Uppdaterade [klassdiagrammet](https://raw.githubusercontent.com/marcusbillman/prg2-gamebook/main/class-diagram.png) och lade till det i repositoryt
