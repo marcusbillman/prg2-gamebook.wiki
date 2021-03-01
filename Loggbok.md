@@ -122,6 +122,12 @@
 
 **Nästa gång:** Finslipa eventuellt på detaljer som uppkommer.
 
-### 23 februari
+### 23 februari 2021
 
 - Körde automatisk kodinspektion och -städning i IntelliJ.
+
+### 1 mars 2021
+
+- Lade till några avsaknade `@param` och genererade Javadoc.
+- Skapade Wiki-sida för [post mortem](https://github.com/marcusbillman/prg2-gamebook/wiki/Post-mortem).
+- Uppdaterade `README.md` med screenshots och länk till post mortem.
